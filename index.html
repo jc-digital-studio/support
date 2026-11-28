@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fusion Drop – Support</title>
+  <meta name="description" content="Help and support for Fusion Drop, the glowing merge puzzle game for iPhone.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-top: #1a1238; --bg-bottom: #050512;
+      --cyan: #22d3ee; --violet: #8c5cf5; --pink: #ed4799;
+      --text: #ffffff; --muted: rgba(255,255,255,0.65); --card: rgba(255,255,255,0.06);
+      --line: rgba(255,255,255,0.12);
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--bg-bottom); }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text);
+      font-family: "Nunito", ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+      background: linear-gradient(180deg, var(--bg-top), var(--bg-bottom)) fixed;
+      padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 56px 24px 72px; }
+    header { text-align: center; margin-bottom: 48px; }
+    .balls { position: relative; width: 140px; height: 110px; margin: 0 auto 20px; }
+    .ball { position: absolute; border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, rgba(255,255,255,0.5), transparent 60%), var(--c);
+      box-shadow: inset -8px -10px 18px rgba(0,0,0,0.3), 0 0 24px var(--c); }
+    .ball::after { content: ""; position: absolute; left: 22%; top: 16%; width: 30%; height: 17%;
+      border-radius: 50%; background: rgba(255,255,255,0.45); }
+    .b1 { --c: var(--violet); width: 78px; height: 78px; left: 54px; top: 26px; }
+    .b2 { --c: var(--cyan); width: 58px; height: 58px; left: 18px; top: 4px; }
+    h1 { margin: 0; font-weight: 900; font-size: clamp(44px, 10vw, 64px); line-height: 1;
+      background: linear-gradient(90deg, var(--cyan), var(--violet), var(--pink));
+      -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .drop { font-weight: 800; letter-spacing: 0.5em; margin: 6px 0 0 0.5em; font-size: 22px; }
+    .tagline { color: var(--muted); font-weight: 700; margin-top: 18px; }
+    h2 { font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted);
+      margin: 40px 0 12px 6px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 8px 22px; }
+    .contact { text-align: center; padding: 28px 22px; }
+    .contact p { color: var(--muted); margin: 0 0 18px; font-weight: 600; }
+    .button { display: inline-block; text-decoration: none; color: #fff; font-weight: 800; font-size: 18px;
+      padding: 14px 28px; border-radius: 16px;
+      background: linear-gradient(135deg, var(--cyan), var(--violet)); box-shadow: 0 6px 20px rgba(140,92,245,0.45); }
+    details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+    details:last-child { border-bottom: none; }
+    summary { cursor: pointer; font-weight: 800; font-size: 17px; list-style: none; display: flex;
+      justify-content: space-between; gap: 12px; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--cyan); font-size: 22px; line-height: 1; }
+    details[open] summary::after { content: "–"; }
+    details p { color: var(--muted); font-weight: 600; line-height: 1.55; margin: 10px 0 2px; }
+    footer { text-align: center; color: rgba(255,255,255,0.4); font-weight: 700; font-size: 14px; margin-top: 48px; }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="balls" aria-hidden="true"><div class="ball b1"></div><div class="ball b2"></div></div>
+      <h1>FUSION</h1>
+      <div class="drop">DROP</div>
+      <p class="tagline">Support &amp; help</p>
+    </header>
+
+    <section class="card contact">
+      <p>Found a bug, have a question or an idea for the game? I’d love to hear from you.</p>
+      <a class="button" href="mailto:YOUR-EMAIL@example.com?subject=Fusion%20Drop%20Support">Email support</a>
+    </section>
+
+    <h2>Frequently asked questions</h2>
+    <section class="card">
+      <details>
+        <summary>How do I play?</summary>
+        <p>Tap and drag to aim, then let go to drop a ball. When two balls of the same colour touch, they fuse into the next colour. Fuse all the way up to pearl and it explodes for bonus points. If your stack stays above the danger line, the game ends.</p>
+      </details>
+      <details>
+        <summary>What’s the difference between Classic and Timed?</summary>
+        <p>Classic has no time limit, but the danger line slowly creeps down as your score rises. Timed gives you 90 seconds to score as much as you can, and every explosion adds 5 more seconds.</p>
+      </details>
+      <details>
+        <summary>Why does the game ask to track my activity?</summary>
+        <p>Fusion Drop is free and supported by ads from Google AdMob. Allowing tracking lets ads be more relevant to you. The game works exactly the same if you say no, and you can change your choice any time in Settings › Privacy &amp; Security › Tracking.</p>
+      </details>
+      <details>
+        <summary>How do I get extra time in Timed mode?</summary>
+        <p>When the clock runs out, you can choose to watch a short ad to get 10 more seconds, once per game. If no ad is available (for example, when you’re offline), the button is greyed out.</p>
+      </details>
+      <details>
+        <summary>There’s no sound. What can I do?</summary>
+        <p>Fusion Drop follows your iPhone’s silent switch, so turn off silent mode first. Then check the Music and Sound Effects sliders in the game’s Settings.</p>
+      </details>
+      <details>
+        <summary>Can I change the app icon?</summary>
+        <p>Yes. In the game’s Settings, choose Match System to follow your home screen’s light, dark or tinted style, or Always Standard to keep the purple icon.</p>
+      </details>
+    </section>
+
+    <footer>
+      <p>© 2026 YOUR NAME · <a href="privacy.html">Privacy Policy</a></p>
+    </footer>
+  </main>
+</body>
+</html>
